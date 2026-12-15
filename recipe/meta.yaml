@@ -1,13 +1,13 @@
 {% set name = "xlsx2csv" %}
-{% set version = "0.8.6" %}
+{% set version = "0.8.8" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/xlsx2csv-{{ version }}.tar.gz
-  sha256: 618fc502612860de8ab8e3d6195e99ef332fffc68337f6b89e59690aad0d20b5
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/xlsx2csv-{{ version }}.tar.gz
+  sha256: e37931fc6cdb44bb55fcfea8affd32b4bc00eb4c8eeead8ee18e8ebda1ec97d1
 
 build:
   entry_points:
